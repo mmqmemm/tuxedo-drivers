@@ -4,6 +4,7 @@
 - <a href="#troubleshooting">Troubleshooting</a>
 
 # Description <a name="description"></a>
+Fork of Tuxedo-drivers with compatibility check disabled.
 Drivers for several platform devices for TUXEDO notebooks meant for the DKMS.
 
 ## Features
