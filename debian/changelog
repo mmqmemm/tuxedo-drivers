@@ -1,3 +1,25 @@
+tuxedo-drivers (4.5.1) jammy; urgency=medium
+
+  * Improve Pulse Gen3 and Gen4 fan control for newer firmware
+  * Add keyboard backlight color sclaing for Stellaris Lite Gen1
+
+ -- Werner Sembach <tux@tuxedocomputers.com>  Fri, 07 Jun 2024 17:12:06 +0200
+
+tuxedo-drivers (4.5.0) jammy; urgency=medium
+
+  * Fix dynamic boost being stuck at 5W
+  * Add Pulse Gen4 support
+  * Add Sirius Gen2 support
+  * Add Pulse Gen3 and Gen4 fan control support
+
+ -- Werner Sembach <tux@tuxedocomputers.com>  Sat, 25 May 2024 16:06:05 +0200
+
+tuxedo-drivers (4.4.3) jammy; urgency=medium
+
+  * Stop generating transitional packages
+
+ -- Werner Sembach <tux@tuxedocomputers.com>  Wed, 08 May 2024 17:29:45 +0200
+
 tuxedo-drivers (4.4.2) jammy; urgency=medium
 
   * Fix Dynamic Boost default

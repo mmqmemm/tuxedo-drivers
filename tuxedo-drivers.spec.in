@@ -76,6 +76,7 @@ rmmod ite_8291 > /dev/null 2>&1 || true
 rmmod ite_8291_lb > /dev/null 2>&1 || true
 rmmod ite_8297 > /dev/null 2>&1 || true
 rmmod ite_829x > /dev/null 2>&1 || true
+rmmod tuxedo_nb05_fan_control > /dev/null 2>&1 || true
 rmmod tuxedo_nb05_kbd_backlight > /dev/null 2>&1 || true
 rmmod tuxedo_nb05_keyboard > /dev/null 2>&1 || true
 rmmod tuxedo_nb05_sensors > /dev/null 2>&1 || true
@@ -104,6 +105,7 @@ modprobe tuxedo_nb05_power_profiles > /dev/null 2>&1 || true
 modprobe tuxedo_nb05_sensors > /dev/null 2>&1 || true
 modprobe tuxedo_nb05_keyboard > /dev/null 2>&1 || true
 modprobe tuxedo_nb05_kbd_backlight > /dev/null 2>&1 || true
+modprobe tuxedo_nb05_fan_control > /dev/null 2>&1 || true
 modprobe tuxedo_nb04_keyboard > /dev/null 2>&1 || true
 modprobe tuxedo_nb04_wmi_ab > /dev/null 2>&1 || true
 modprobe tuxedo_nb04_wmi_bs > /dev/null 2>&1 || true
@@ -135,6 +137,7 @@ rmmod ite_8291 > /dev/null 2>&1 || true
 rmmod ite_8291_lb > /dev/null 2>&1 || true
 rmmod ite_8297 > /dev/null 2>&1 || true
 rmmod ite_829x > /dev/null 2>&1 || true
+rmmod tuxedo_nb05_fan_control > /dev/null 2>&1 || true
 rmmod tuxedo_nb05_kbd_backlight > /dev/null 2>&1 || true
 rmmod tuxedo_nb05_keyboard > /dev/null 2>&1 || true
 rmmod tuxedo_nb05_sensors > /dev/null 2>&1 || true
@@ -154,6 +157,16 @@ echo "Start UPower again"
 systemctl restart upower 2>&1 || true
 
 %changelog
+* Fri Jun 07 2024 Werner Sembach <tux@tuxedocomputers.com> 4.5.1-1
+- Improve Pulse Gen3 and Gen4 fan control for newer firmware
+- Add keyboard backlight color sclaing for Stellaris Lite Gen1
+* Sat May 25 2024 Werner Sembach <tux@tuxedocomputers.com> 4.5.0-1
+- Fix dynamic boost being stuck at 5W
+- Add Pulse Gen4 support
+- Add Sirius Gen2 support
+- Add Pulse Gen3 and Gen4 fan control support
+* Wed May 08 2024 Werner Sembach <tux@tuxedocomputers.com> 4.4.3-1
+- Stop generating transitional packages
 * Fri Apr 26 2024 Werner Sembach <tux@tuxedocomputers.com> 4.4.2-1
 - Fix Dynamic Boost default
 - Dev/Debug: Pass through make arguments to sub makes
