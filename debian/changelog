@@ -1,3 +1,23 @@
+tuxedo-drivers (4.6.0) jammy; urgency=medium
+
+  * Enable fn_lock on Aura Gen3 refresh
+
+ -- Werner Sembach <tux@tuxedocomputers.com>  Thu, 11 Jul 2024 21:56:59 +0200
+
+tuxedo-drivers (4.5.4) jammy; urgency=medium
+
+  * Fix keyboard backlight quirk list error for Stellaris Gen5 and Gen6
+
+ -- Werner Sembach <tux@tuxedocomputers.com>  Wed, 10 Jul 2024 16:24:14 +0200
+
+tuxedo-drivers (4.5.3) jammy; urgency=medium
+
+  * Fix touchpad toggle key sometimes not working
+  * Fix fans having realy slow ramp up speed
+  * Fix fans sometimes shutting off under sustained load
+
+ -- Werner Sembach <tux@tuxedocomputers.com>  Thu, 27 Jun 2024 17:32:18 +0200
+
 tuxedo-drivers (4.5.2) jammy; urgency=medium
 
   * Rename Stellaris Slim Gen1 => Gen6 for the release
