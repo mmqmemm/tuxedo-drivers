@@ -1023,12 +1023,11 @@ static void clevo_keyboard_remove_device_interface(struct platform_device *dev)
 	}
 }
 
-static int clevo_keyboard_remove(struct platform_device *dev)
+static void clevo_keyboard_remove(struct platform_device *dev)
 {
 	clevo_flexicharger_remove();
 	clevo_keyboard_remove_device_interface(dev);
 	clevo_leds_remove(dev);
-	return 0;
 }
 
 static int clevo_keyboard_suspend(struct platform_device *dev, pm_message_t state)

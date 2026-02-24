@@ -248,7 +248,6 @@ static const struct acpi_device_id clevo_acpi_device_ids[] = {
 static struct acpi_driver clevo_acpi_driver = {
 	.name = DRIVER_NAME,
 	.class = DRIVER_NAME,
-	.owner = THIS_MODULE,
 	.ids = clevo_acpi_device_ids,
 	.flags = ACPI_DRIVER_ALL_NOTIFY_EVENTS,
 	.ops = {

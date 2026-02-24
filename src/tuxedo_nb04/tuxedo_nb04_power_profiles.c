@@ -214,13 +214,11 @@ static int __init tuxedo_nb04_power_profiles_probe(struct platform_device *pdev)
 	return 0;
 }
 
-static int tuxedo_nb04_power_profiles_remove(struct platform_device *pdev)
+static void tuxedo_nb04_power_profiles_remove(struct platform_device *pdev)
 {
 	pr_debug("driver remove\n");
 	struct driver_data_t *driver_data = dev_get_drvdata(&pdev->dev);
 	sysfs_remove_group(&driver_data->pdev->dev.kobj, &platform_profile_attr_group);
-
-	return 0;
 }
 
 static struct platform_device *tuxedo_nb04_power_profiles_device;
